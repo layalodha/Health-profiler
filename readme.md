@@ -114,7 +114,7 @@ curl -X POST http://localhost:5001/api/profile \
 }'
 ```
 ## 🖼️ 2. Image Input Example
-![alt text](<Screenshot 2025-10-03 at 21.19.16.png>)
+![alt text](<readmeImage/Screenshot 2025-10-03 at 21.19.16.png>)
 
 
 # Save a survey image as test.png in your current directory
